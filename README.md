@@ -1,1 +1,2 @@
-# zarodoga_12_15 cucc
+# zarodoga_12_15
+## zarodoga egyéni része
